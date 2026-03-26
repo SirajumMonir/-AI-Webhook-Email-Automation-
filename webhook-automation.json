@@ -1,0 +1,71 @@
+{
+  "name": "webhook-automation",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "test-webhook",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "ee74b501-1802-4dc2-815d-4f9ed3238fd9",
+      "name": "Webhook",
+      "webhookId": "550dc528-29f9-4b6c-afae-a57bafe0ac3f"
+    },
+    {
+      "parameters": {
+        "fromEmail": "sirajummonir20@gmail.com",
+        "toEmail": "sirajummonir20@gmail.com",
+        "subject": "Test Email from n8n 🚀",
+        "emailFormat": "text",
+        "text": "Hello! \nMy SMTP Automation is working perfectly before my shift!",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "9e223edf-b8e0-4cd8-a3fe-00a84ae3c54b",
+      "name": "Send an Email",
+      "webhookId": "e3b7c067-cf88-476f-8c9f-5a29db7dc0af",
+      "credentials": {
+        "smtp": {
+          "id": "mlAw1OAyhwHGwCTH",
+          "name": "SMTP account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Send an Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "444f4ac7-c493-4e5d-9939-136810c32655",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "7118959e1ad18fc85a3dafbee478e12e6dd7dc52dc2b23d0535b7764f79c7994"
+  },
+  "id": "FkfSY7CEXWemGc1f",
+  "tags": []
+}
